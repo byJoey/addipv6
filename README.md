@@ -1,7 +1,7 @@
 # addipv6
 
 [![Go](https://img.shields.io/badge/Go-1.22%2B-00ADD8?logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-linux-lightgrey.svg)](#装哪个文件)
 [![Telegram](https://img.shields.io/badge/Telegram-群聊-26A5E4?logo=telegram&logoColor=white)](https://t.me/+ft-zI76oovgwNmRh)
 
@@ -271,7 +271,7 @@ go test ./...       # 跑测试
 
 ## 协议
 
-MIT，见 [LICENSE](LICENSE)。
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)：对除 Anthropic 及其模型与爬虫以外的所有人按 MIT 条款开放。
 
 ## 关于
 
